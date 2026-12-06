@@ -1,80 +1,86 @@
-<h1 align="center">Hi, I'm Khushi 👋</h1>
+<h1 align="center">Hi, I'm Khushi</h1>
 
 <p align="center">
-  <b>M.S. Computer Science @ NYU '27 · Software Engineer · ML & Full-Stack</b><br>
-  Building systems where data, infrastructure, and product meet.
+  <b>M.S. Computer Science @ NYU Tandon '27 · Software Engineer · Backend & Data Systems</b>
 </p>
 
 <p align="center">
+  <a href="https://khushi-agarwal-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/khushi-agarwal-13650a224/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ka2653@nyu.edu"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:khushiagarwal3902@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-###  About
+### About
 
-I'm a graduate student at NYU focused on **software engineering, machine learning, and data systems**. Currently a Software Engineering Intern at **GoElite**, where I build full-stack features and integrate AI/LLM APIs into user-facing tools.
+I'm a Software Engineering Intern at **GoElite**, where I built the Flask REST API behind **5,000+** job listings in our iOS and Android apps and a WhatsApp lead agent on Claude and HubSpot that replies to new leads in **2 minutes**. Before that I built a Flask inventory catalog at Galaxy Infocom and replaced Excel shipment tracking with a Flask app at Mitsui & Co.
 
-I care most about **systems that ship** — production code, real users, and the messy engineering work in between.
+I like backend work that real people use every day: APIs, data pipelines and the tooling around them.
 
-**Open to:** Full-time SWE / ML Engineer / Data Engineer roles starting **May 2027**.
-
----
-
-###  Tech I Work With
-
-**Languages:** Python · Java · TypeScript · JavaScript · Scala · SQL · C
-**Frontend:** React · Three.js · Next.js · HTML/CSS · Plotly Dash
-**Backend & Data:** Node.js · Express · Django · MongoDB · PostgreSQL · Azure SQL · Apache Spark · HDFS
-**AI / ML / Data:** LLM APIs (Groq, Azure OpenAI) · Neo4j · Qdrant · Vector DBs · RAG · PyTorch · scikit-learn · Pandas · NumPy
-**Cloud & DevOps:** Microsoft Azure · Google Cloud Platform · GitHub Actions · Docker · Playwright
+**Open to:** full-time Software Engineer, Data Engineer and ML Engineer roles starting **May 2027**.
 
 ---
 
-###  Featured Projects
+### Tech I work with
 
-####  [FinDash](https://github.com/Khushi140303/findash-showcase) — GraphRAG Financial Intelligence Platform
-NYU Software Engineering capstone, built by a team of 6. Freemium platform combining a 3D Three.js market constellation, GraphRAG-grounded SEC filing chatbot (Neo4j + Qdrant + Azure OpenAI), and strategy backtesting. **Live on Azure** with 170+ team commits.
+**Languages:** Python · Java · C/C++ · JavaScript · SQL · Scala  
+**Backend & Data:** Flask · Django · FastAPI · React · REST APIs · PostgreSQL · MongoDB · DynamoDB · BigQuery · Apache Spark  
+**Cloud & DevOps:** AWS (Lambda, ECS Fargate, Step Functions) · GCP (Cloud Run, Cloud SQL) · Docker · Git · Linux · CI/CD  
+**AI / ML:** LLM APIs (Claude, Groq) · RAG · Neo4j · Qdrant · PyTorch · scikit-learn · Pandas
 
-**Stack:** TypeScript · React · Three.js · Python · Django · Neo4j · Qdrant · Azure · GitHub Actions
+---
 
-🔗 **[Live Demo](https://fin-dash.azurewebsites.net/)** · **[Showcase →](https://github.com/Khushi140303/findash-showcase)**
+### Featured projects
 
-####  [Does Money Buy Wins?](https://github.com/Khushi140303/sports-viz-final) — Sports Analytics + LLM Chat
-Interactive multi-view dashboard analyzing the payroll-performance relationship across NFL, NBA, and MLB (1990–2022). Features a 3D rotatable scatter and an AI chat interface powered by Llama 3.3-70B via the Groq API.
+#### [FinDash](https://github.com/Khushi140303/findash-showcase): GraphRAG Q&A over SEC filings
+NYU Software Engineering capstone. Raised cited-answer accuracy from **35%** to **85%** on **40** analyst questions with GraphRAG over **268** SEC filings. I wrote React components for asset search, the detail panel and the news feed, plus a feature-flagged chat router.
 
-**Stack:** Python · Dash · Plotly · Groq API · Llama 3.3
+**Stack:** React · Django · Neo4j · Qdrant · Three.js  
+**[Live demo](https://findash-612y.onrender.com)** · **[Showcase](https://github.com/Khushi140303/findash-showcase)**
 
-####  [Brooklyn Real Estate Dashboard](https://github.com/Khushi140303/mp2-brooklyn-dashboard) — Live Deployed
-Interactive Plotly Dash dashboard on NYC Brooklyn rolling sales data. Deployed to Render with neighborhood-level filtering, dynamic range sliders, and percentile-based outlier handling.
+#### [Multi-Tenant Database Service](https://github.com/boubinmj/multitenant-datastore): per-tenant databases on AWS
+Database-per-tenant SQLite service that served **1,000** load-tested tenants at **under 60 ms** p95, with canary-first schema rollouts that halt automatically.
 
-**Stack:** Python · Dash · Plotly · Render
+**Stack:** Python · AWS Lambda · DynamoDB
 
-🔗 **[Live Demo](https://mp2-brooklyn-dashboard.onrender.com)**
+#### [Vouch](https://github.com/Khushi140303/Vouch): scam detection for recruiter emails
+Built in a one-day NYU hackathon: a Chrome extension and a Slack bot that flag recruiter-email scams inside Gmail and Slack, wired to the team's FastAPI service and passing all **14** end-to-end checks.
 
-####  [MovieMate](https://github.com/Khushi140303/MovieMate) — Full-Stack Movie Review App
-Node.js/Express + MongoDB platform with Passport.js authentication, OMDb API integration, and authenticated review/watchlist flows.
+**Stack:** JavaScript · Chrome Extension · Slack Bolt  
+**[Demo](https://www.linkedin.com/feed/update/urn:li:activity:7507524880012165120/)**
 
-**Stack:** Node.js · Express · MongoDB · Mongoose · Passport.js · Axios
+#### [Photo Album Search](https://github.com/Khushi140303/photo-album-search): natural-language photo search
+Plain-English photo search: Rekognition tags each upload and a Lex bot queries OpenSearch. CodePipeline deploys both Lambdas and the frontend on every push, with the stack in CloudFormation.
 
-####  [E-Commerce Customer Segmentation on Spark](https://github.com/Khushi140303/ecommerce-customer-segmentation)
-Distributed 4-stage data pipeline (Ingestion → ETL → Profiling → Analytics) built in Scala on Apache Spark, running on Google Cloud Dataproc with HDFS storage.
+**Stack:** Python · AWS Lambda · Lex · Rekognition · OpenSearch
+
+#### [Dining Concierge](https://github.com/Khushi140303/cloud-hw1-dining-concierge): restaurant suggestions over chat
+Serverless Lex chatbot that recommends restaurants from **1,200** Yelp listings in **6** cuisines and emails the picks with SES. An SQS queue and a worker Lambda keep chat separate from recommendations.
+
+**Stack:** Python · AWS Lambda · Lex · SQS · SES
+
+#### [Does Money Buy Wins?](https://github.com/Khushi140303/sports-viz-final): sports payroll analytics
+Dash app comparing payroll and performance across NFL, NBA and MLB (1990 to 2022), with a 3D scatter and an LLM chat on the Groq API.
+
+**Stack:** Python · Dash · Plotly · Groq API
+
+#### [E-Commerce Sales Pipeline on Spark](https://github.com/Khushi140303/ecommerce-customer-segmentation)
+Four-stage Scala pipeline (ingestion, ETL, profiling, analytics) on Apache Spark, running on Google Cloud Dataproc with HDFS.
 
 **Stack:** Scala · Apache Spark · HDFS · GCP Dataproc
 
 ---
 
-###  Recognition
+### Recognition
 
-- **Presidential Honors Scholar** — NYU College of Arts & Science (2025) · for research excellence in ML and predictive modeling
-- **Dean's List** — NYU College of Arts & Science (2024) · top academic performance in CS & Data Science
+- **Presidential Honors Scholar**, NYU College of Arts & Science (ML/NLP research on box office prediction)
+- **Dean's List**, NYU College of Arts & Science (2021-22, 2023-24)
 
 ---
 
-###  Let's connect
+### Contact
 
-I'm always up for a conversation about systems, ML, or building things that ship.
-
-**LinkedIn:** [linkedin.com/in/khushi-agarwal-13650a224](https://www.linkedin.com/in/khushi-agarwal-13650a224/)
-**Email:** ka2653@nyu.edu
+**Portfolio:** [khushi-agarwal-portfolio.vercel.app](https://khushi-agarwal-portfolio.vercel.app)  
+**LinkedIn:** [linkedin.com/in/khushi-agarwal-13650a224](https://www.linkedin.com/in/khushi-agarwal-13650a224/)  
+**Email:** khushiagarwal3902@gmail.com
