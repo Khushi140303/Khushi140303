@@ -40,9 +40,9 @@ NYU Software Engineering capstone. Raised cited-answer accuracy from **35%** to 
 **[Live demo](https://findash-612y.onrender.com)** · **[Showcase](https://github.com/Khushi140303/findash-showcase)**
 
 #### [Multi-Tenant Database Service](https://github.com/boubinmj/multitenant-datastore): per-tenant databases on AWS
-Database-per-tenant SQLite service that served **1,000** load-tested tenants at **under 60 ms** p95, with canary-first schema rollouts that halt automatically.
+Team-built AWS service that gives every tenant its own SQLite database. I built the edge: Cognito sign-in and a Lambda authorizer that bind each request to one tenant, reject all **7** bad-token cases we tested, and block suspended tenants within about **15 seconds**.
 
-**Stack:** Python · AWS Lambda · DynamoDB
+**Stack:** Python · API Gateway · Cognito · AWS Lambda · ECS Fargate · DynamoDB
 
 #### [Vouch](https://github.com/Khushi140303/Vouch): scam detection for recruiter emails
 Built in a one-day NYU hackathon: a Chrome extension and a Slack bot that flag recruiter-email scams inside Gmail and Slack, wired to the team's FastAPI service and passing all **14** end-to-end checks.
